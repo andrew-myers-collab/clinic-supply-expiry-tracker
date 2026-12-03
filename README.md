@@ -1,5 +1,7 @@
 # clinic-supply-expiry-tracker
 
+[![ci](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/clinic-supply-expiry-tracker/actions/workflows/ci.yml)
+
 A free clinic holds donated and bought supplies with expiry dates. Expired items stay on shelves, and newer lots get used first by mistake. This tool records supply lots with their expiry dates, lists what is expired or expiring, and prints a use-first list for each shelf. It is written for volunteers and a supply lead, not for engineers.
 
 This tool tracks dates. It gives no clinical advice and does not say a product is safe after its date. Follow your medical director and the supplier labels for every expiry decision.
